@@ -3,15 +3,15 @@
 <h1 align="center">Hi 👋, I'm Master Subhajit Ghosh</h1>
 <h3 align="center">I'm currently experimenting with AI.</h3>
 
-- 🔭 I’m currently working on my [Portfolio](https://mastersubhajit.com/)
+- 🔭 I’m currently working on my [Company](https://mastersubhajit.com/)
 
-- 🌱 I’m currently learning **NLP**
+- 🌱 I’m currently learning **Humans**
 
 - 👯 I’m looking to collaborate with **AI Researchers**
 
 - 👨‍💻 All of my projects are available at [GitHub](github.com/mastersubhajit)
 
-- 📫 How to reach me **hello@mastersubhajit.com** or through [LinkedIn](https://www.linkedin.com/in/mastersubhajit/)
+- 📫 How to reach me **mastersubhajit@zohomail.com** or through [LinkedIn](https://www.linkedin.com/in/mastersubhajit/)
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
